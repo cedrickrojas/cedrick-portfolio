@@ -1,4 +1,4 @@
-# Cedrick - Graphic Designer
+# Cedrick Rojas
 
 A modern, professional portfolio website for a graphic designer built with Next.js 14 and Tailwind CSS.
 
