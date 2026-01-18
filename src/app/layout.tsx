@@ -8,12 +8,12 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Cedrick - Graphic Designer Portfolio",
+  title: "Cedrick - Graphic Designer",
   description: "Creating bold visual identities and stunning designs that bring brands to life.",
   keywords: ["Graphic Designer", "Portfolio", "Brand Identity", "Visual Design", "Logo Design"],
   authors: [{ name: "Cedrick" }],
   openGraph: {
-    title: "Cedrick - Graphic Designer Portfolio",
+    title: "Cedrick - Graphic Designer",
     description: "Creating bold visual identities and stunning designs",
     type: "website",
   },
