@@ -40,34 +40,34 @@ export default function Hero() {
       </div>
       
       <div className="max-w-6xl mx-auto text-center opacity-0 relative z-10" style={{ animation: "fadeIn 1s ease-out forwards" }}>
-        <p className="text-sm md:text-base text-accent mb-3 uppercase tracking-widest font-bold animate-text-reveal" style={{ animationDelay: "0.2s", opacity: 0 }}>
+        <p className="text-xs sm:text-sm md:text-base text-accent mb-2 sm:mb-3 uppercase tracking-widest font-bold animate-text-reveal" style={{ animationDelay: "0.2s", opacity: 0 }}>
           CEDRICK
         </p>
         
-        <h1 className="text-5xl md:text-7xl font-black bg-clip-text text-transparent bg-gradient-to-r from-white via-accent to-white mb-20 uppercase tracking-tight animate-text-reveal" style={{ animationDelay: "0.4s", opacity: 0 }}>
+        <h1 className="text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-black bg-clip-text text-transparent bg-gradient-to-r from-white via-accent to-white mb-10 sm:mb-16 md:mb-20 uppercase tracking-tight animate-text-reveal" style={{ animationDelay: "0.4s", opacity: 0 }}>
           GRAPHIC DESIGNER
         </h1>
 
-        <h2 className="text-4xl md:text-6xl font-black text-white mb-16 tracking-tight animate-text-reveal" style={{ animationDelay: "0.6s", opacity: 0 }}>
+        <h2 className="text-2xl sm:text-3xl md:text-5xl lg:text-6xl font-black text-white mb-8 sm:mb-12 md:mb-16 tracking-tight animate-text-reveal" style={{ animationDelay: "0.6s", opacity: 0 }}>
           P O R T F O L I O
         </h2>
 
-        <div className="flex flex-col sm:flex-row items-center justify-center gap-8">
+        <div className="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-8">
           <Link
             href="#projects"
-            className="text-slate-400 hover:text-accent transition-all duration-300 uppercase tracking-widest text-sm font-bold hover:translate-x-2 inline-flex items-center gap-2 group"
+            className="text-slate-400 hover:text-accent transition-all duration-300 uppercase tracking-widest text-xs sm:text-sm font-bold hover:translate-x-2 inline-flex items-center gap-2 group"
           >
             VIEW WORK <span className="inline-block transition-transform group-hover:translate-y-1">↓</span>
           </Link>
           <Link
             href="#contact"
-            className="text-slate-400 hover:text-accent transition-all duration-300 uppercase tracking-widest text-sm font-bold hover:translate-x-2 inline-flex items-center gap-2 group"
+            className="text-slate-400 hover:text-accent transition-all duration-300 uppercase tracking-widest text-xs sm:text-sm font-bold hover:translate-x-2 inline-flex items-center gap-2 group"
           >
             CONTACT <span className="inline-block transition-transform group-hover:translate-x-1">→</span>
           </Link>
         </div>
 
-        <div className="mt-20 flex items-center justify-center gap-8">
+        <div className="mt-12 sm:mt-16 md:mt-20 flex items-center justify-center gap-4 sm:gap-6 md:gap-8">
           <a
             href="https://www.instagram.com/zxd.wrld/"
             target="_blank"

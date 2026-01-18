@@ -148,18 +148,18 @@ export default function Projects() {
   }, []);
 
   return (
-    <section ref={sectionRef} id="projects" className="py-32 px-6 lg:px-8 bg-dark-light">
+    <section ref={sectionRef} id="projects" className="py-20 md:py-32 px-4 md:px-6 lg:px-8 bg-dark-light">
       <div className="max-w-7xl mx-auto">
-        <div className="mb-20">
-          <h2 className="text-4xl md:text-5xl font-black text-white mb-8 tracking-tight">
+        <div className="mb-12 md:mb-20">
+          <h2 className="text-3xl md:text-4xl lg:text-5xl font-black text-white mb-6 md:mb-8 tracking-tight">
             [.CONTENTS]
           </h2>
           
           {/* Category Filter */}
-          <div className="flex gap-6 mb-8">
+          <div className="flex gap-3 md:gap-6 mb-6 md:mb-8 overflow-x-auto pb-2">
             <button
               onClick={() => setActiveCategory("all")}
-              className={`text-sm font-bold uppercase tracking-widest transition-all duration-500 pb-2 border-b-2 transform hover:scale-110 ${
+              className={`text-xs md:text-sm font-bold uppercase tracking-widest transition-all duration-500 pb-2 border-b-2 transform hover:scale-110 whitespace-nowrap ${
                 activeCategory === "all" 
                   ? "text-white border-accent" 
                   : "text-slate-500 border-transparent hover:text-slate-300"
@@ -169,7 +169,7 @@ export default function Projects() {
             </button>
             <button
               onClick={() => setActiveCategory("design")}
-              className={`text-sm font-bold uppercase tracking-widest transition-all duration-500 pb-2 border-b-2 transform hover:scale-110 ${
+              className={`text-xs md:text-sm font-bold uppercase tracking-widest transition-all duration-500 pb-2 border-b-2 transform hover:scale-110 whitespace-nowrap ${
                 activeCategory === "design" 
                   ? "text-white border-accent" 
                   : "text-slate-500 border-transparent hover:text-slate-300"
@@ -179,7 +179,7 @@ export default function Projects() {
             </button>
             <button
               onClick={() => setActiveCategory("web")}
-              className={`text-sm font-bold uppercase tracking-widest transition-all duration-500 pb-2 border-b-2 transform hover:scale-110 ${
+              className={`text-xs md:text-sm font-bold uppercase tracking-widest transition-all duration-500 pb-2 border-b-2 transform hover:scale-110 whitespace-nowrap ${
                 activeCategory === "web" 
                   ? "text-white border-accent" 
                   : "text-slate-500 border-transparent hover:text-slate-300"
@@ -189,19 +189,19 @@ export default function Projects() {
             </button>
           </div>
           
-          <p className="text-sm text-slate-500 uppercase tracking-wider">
+          <p className="text-xs md:text-sm text-slate-500 uppercase tracking-wider">
             CLICK TO VIEW FULL DETAILS
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 gap-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 md:gap-8">
           {displayedProjects.map((project) => (
             <div
               key={project.id}
-              className="project-card group bg-dark overflow-hidden transition-all duration-500 cursor-pointer border border-slate-800 hover:border-accent/70 opacity-0 hover:shadow-2xl hover:shadow-accent/30 transform hover:-translate-y-3 hover:bg-dark-light"
+              className="project-card group bg-dark overflow-hidden transition-all duration-500 cursor-pointer border border-slate-800 hover:border-accent/70 opacity-0 hover:shadow-2xl hover:shadow-accent/30 transform hover:-translate-y-2 sm:hover:-translate-y-3 hover:bg-dark-light"
               onClick={() => setSelectedProject(project)}
             >
-              <div className="relative h-80 overflow-hidden bg-black">
+              <div className="relative h-64 sm:h-72 md:h-80 overflow-hidden bg-black">
                 <img
                   src={project.image}
                   alt={project.title}
@@ -211,16 +211,16 @@ export default function Projects() {
                 <div className="absolute inset-0 bg-gradient-to-b from-accent/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
               </div>
               
-              <div className="p-6">
-                <span className="text-xs font-bold text-accent/80 uppercase tracking-widest group-hover:text-accent transition-colors">{project.category}</span>
-                <h3 className="text-xl font-black text-white mt-2 mb-3 group-hover:text-accent transition-colors tracking-tight uppercase">
+              <div className="p-4 sm:p-5 md:p-6">
+                <span className="text-xs font-bold text-accent/80 uppercase tracking-widest group-hover:text-accent transition-colors text-[10px] sm:text-xs">{project.category}</span>
+                <h3 className="text-lg sm:text-xl font-black text-white mt-2 mb-3 group-hover:text-accent transition-colors tracking-tight uppercase">
                   {project.title}
                 </h3>
-                <div className="flex flex-wrap gap-2">
+                <div className="flex flex-wrap gap-2 mt-3">
                   {project.tags.map((tag) => (
                     <span
                       key={tag}
-                      className="text-xs text-slate-600 uppercase tracking-wider group-hover:text-slate-400 transition-colors bg-slate-800/50 px-2 py-1 rounded"
+                      className="text-[10px] sm:text-xs text-slate-600 uppercase tracking-wider group-hover:text-slate-400 transition-colors bg-slate-800/50 px-2 py-1 rounded"
                     >
                       {tag}
                     </span>
