@@ -40,11 +40,11 @@ export default function Hero() {
       </div>
       
       <div className="max-w-6xl mx-auto text-center opacity-0 relative z-10" style={{ animation: "fadeIn 1s ease-out forwards" }}>
-        <p className="text-sm md:text-base text-slate-500 mb-3 uppercase tracking-widest font-bold animate-text-reveal" style={{ animationDelay: "0.2s", opacity: 0 }}>
+        <p className="text-sm md:text-base text-accent mb-3 uppercase tracking-widest font-bold animate-text-reveal" style={{ animationDelay: "0.2s", opacity: 0 }}>
           CEDRICK
         </p>
         
-        <h1 className="text-5xl md:text-7xl font-black text-white mb-20 uppercase tracking-tight animate-text-reveal" style={{ animationDelay: "0.4s", opacity: 0 }}>
+        <h1 className="text-5xl md:text-7xl font-black bg-clip-text text-transparent bg-gradient-to-r from-white via-accent to-white mb-20 uppercase tracking-tight animate-text-reveal" style={{ animationDelay: "0.4s", opacity: 0 }}>
           GRAPHIC DESIGNER
         </h1>
 
@@ -55,13 +55,13 @@ export default function Hero() {
         <div className="flex flex-col sm:flex-row items-center justify-center gap-8">
           <Link
             href="#projects"
-            className="text-slate-400 hover:text-white transition-all duration-300 uppercase tracking-widest text-sm font-bold hover:translate-x-2 inline-flex items-center gap-2"
+            className="text-slate-400 hover:text-accent transition-all duration-300 uppercase tracking-widest text-sm font-bold hover:translate-x-2 inline-flex items-center gap-2 group"
           >
             VIEW WORK <span className="inline-block transition-transform group-hover:translate-y-1">↓</span>
           </Link>
           <Link
             href="#contact"
-            className="text-slate-400 hover:text-white transition-all duration-300 uppercase tracking-widest text-sm font-bold hover:translate-x-2 inline-flex items-center gap-2"
+            className="text-slate-400 hover:text-accent transition-all duration-300 uppercase tracking-widest text-sm font-bold hover:translate-x-2 inline-flex items-center gap-2 group"
           >
             CONTACT <span className="inline-block transition-transform group-hover:translate-x-1">→</span>
           </Link>

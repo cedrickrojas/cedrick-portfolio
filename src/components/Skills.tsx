@@ -80,12 +80,12 @@ export default function Skills() {
           {skills.map((skill) => (
             <div
               key={skill.category}
-              className="skill-card bg-dark/50 rounded-xl p-8 hover:shadow-2xl hover:shadow-accent/10 transition-all duration-500 border border-slate-700/50 hover:border-accent/50 opacity-0 transform hover:scale-105"
+              className="skill-card bg-gradient-to-br from-dark-light/50 to-dark/30 rounded-xl p-8 hover:shadow-2xl hover:shadow-accent/20 transition-all duration-500 border border-slate-700/50 hover:border-accent/80 opacity-0 transform hover:scale-105 hover:bg-gradient-to-br hover:from-dark-light hover:to-dark"
             >
-              <h3 className="text-2xl font-bold text-white mb-6 tracking-tight uppercase">{skill.category}</h3>
+              <h3 className="text-2xl font-bold text-white mb-6 tracking-tight uppercase group-hover:text-accent transition-colors">{skill.category}</h3>
               <ul className="space-y-4">
                 {skill.items.map((item) => (
-                  <li key={item} className="flex items-center text-slate-300 text-base">
+                  <li key={item} className="flex items-center text-slate-300 text-base hover:text-white transition-colors">
                     <svg
                       className="w-5 h-5 text-accent mr-3 flex-shrink-0"
                       fill="currentColor"
@@ -110,16 +110,16 @@ export default function Skills() {
           <h3 className="text-4xl font-black text-white mb-16 text-center tracking-tight uppercase">My Process</h3>
           <div className="grid md:grid-cols-4 gap-8">
             {process.map((item, index) => (
-              <div key={item.step} className="relative">
+              <div key={item.step} className="relative group">
                 <div className="text-center">
-                  <div className="inline-flex items-center justify-center w-20 h-20 bg-gradient-to-br from-accent to-sky-300 text-dark rounded-xl text-2xl font-black mb-6 shadow-lg shadow-accent/30 hover:shadow-accent/50 transition-all duration-300 hover:scale-110 animate-glow">
+                  <div className="inline-flex items-center justify-center w-20 h-20 bg-gradient-to-br from-accent via-sky-400 to-sky-300 text-dark rounded-xl text-2xl font-black mb-6 shadow-lg shadow-accent/50 hover:shadow-accent/80 transition-all duration-300 hover:scale-125 animate-pulse-glow">
                     {item.step}
                   </div>
-                  <h4 className="text-xl font-bold text-white mb-4 tracking-tight uppercase">{item.title}</h4>
-                  <p className="text-slate-400 leading-relaxed">{item.description}</p>
+                  <h4 className="text-xl font-bold text-white mb-4 tracking-tight uppercase group-hover:text-accent transition-colors">{item.title}</h4>
+                  <p className="text-slate-400 leading-relaxed group-hover:text-slate-300 transition-colors">{item.description}</p>
                 </div>
                 {index < process.length - 1 && (
-                  <div className="hidden md:block absolute top-10 left-[60%] w-[80%] h-0.5 bg-slate-700" />
+                  <div className="hidden md:block absolute top-10 left-[60%] w-[80%] h-0.5 bg-gradient-to-r from-slate-700 via-accent/30 to-slate-700 group-hover:via-accent/60 transition-all duration-300" />
                 )}
               </div>
             ))}

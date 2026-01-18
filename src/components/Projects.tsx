@@ -198,7 +198,7 @@ export default function Projects() {
           {displayedProjects.map((project) => (
             <div
               key={project.id}
-              className="project-card group bg-dark overflow-hidden transition-all duration-500 cursor-pointer border border-slate-800 hover:border-accent/50 opacity-0 hover:shadow-2xl hover:shadow-accent/20 transform hover:-translate-y-2"
+              className="project-card group bg-dark overflow-hidden transition-all duration-500 cursor-pointer border border-slate-800 hover:border-accent/70 opacity-0 hover:shadow-2xl hover:shadow-accent/30 transform hover:-translate-y-3 hover:bg-dark-light"
               onClick={() => setSelectedProject(project)}
             >
               <div className="relative h-80 overflow-hidden bg-black">
@@ -207,19 +207,20 @@ export default function Projects() {
                   alt={project.title}
                   className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+                <div className="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+                <div className="absolute inset-0 bg-gradient-to-b from-accent/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
               </div>
               
               <div className="p-6">
-                <span className="text-xs font-bold text-slate-500 uppercase tracking-widest">{project.category}</span>
-                <h3 className="text-xl font-black text-white mt-2 mb-3 group-hover:text-slate-300 transition-colors tracking-tight uppercase">
+                <span className="text-xs font-bold text-accent/80 uppercase tracking-widest group-hover:text-accent transition-colors">{project.category}</span>
+                <h3 className="text-xl font-black text-white mt-2 mb-3 group-hover:text-accent transition-colors tracking-tight uppercase">
                   {project.title}
                 </h3>
                 <div className="flex flex-wrap gap-2">
                   {project.tags.map((tag) => (
                     <span
                       key={tag}
-                      className="text-xs text-slate-600 uppercase tracking-wider"
+                      className="text-xs text-slate-600 uppercase tracking-wider group-hover:text-slate-400 transition-colors bg-slate-800/50 px-2 py-1 rounded"
                     >
                       {tag}
                     </span>
