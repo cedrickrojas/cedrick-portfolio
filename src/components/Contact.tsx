@@ -120,7 +120,7 @@ export default function Contact() {
 
               {submitStatus === "success" && (
                 <p className="text-accent text-center font-bold uppercase tracking-wider text-sm">
-                  Message sent successfully! I'll get back to you soon.
+                  Message sent successfully! I&apos;ll get back to you soon.
                 </p>
               )}
               {submitStatus === "error" && (
@@ -184,7 +184,7 @@ export default function Contact() {
 
             <div className="pt-8 border-t border-slate-700">
               <p className="text-sm text-slate-400 leading-relaxed">
-                Available for freelance projects and full-time opportunities. Let's create something amazing together.
+                Available for freelance projects and full-time opportunities. Let&apos;s create something amazing together.
               </p>
             </div>
           </div>

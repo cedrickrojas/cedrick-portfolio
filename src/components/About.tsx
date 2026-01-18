@@ -39,7 +39,7 @@ export default function About() {
           <div className="animate-on-scroll opacity-0">
             <div className="space-y-6 text-slate-300 leading-relaxed text-base uppercase">
               <p className="text-xl font-bold mb-8">
-                I'M A GRAPHIC DESIGNER WHO COMBINES CREATIVITY AND BOLD EXPRESSION TO CREATE STRIKING, EXPERIMENTAL, AND FUNCTIONAL VISUAL EXPERIENCES.
+                I&apos;M A GRAPHIC DESIGNER WHO COMBINES CREATIVITY AND BOLD EXPRESSION TO CREATE STRIKING, EXPERIMENTAL, AND FUNCTIONAL VISUAL EXPERIENCES.
               </p>
               <p className="text-sm">
                 I FOCUS ON CRAFTING DESIGNS THAT ARE VISUALLY POWERFUL AND CONCEPTUALLY STRONG. MY GOAL IS TO CREATE WORK THAT NOT ONLY LOOKS BOLD BUT ALSO DELIVERS A MEANINGFUL IMPACT.
