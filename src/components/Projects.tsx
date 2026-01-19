@@ -205,10 +205,10 @@ export default function Projects() {
           </h2>
           
           {/* Category Filter */}
-          <div className="flex gap-3 md:gap-6 mb-6 md:mb-8 overflow-x-auto pb-2">
+          <div className="flex flex-wrap gap-2 sm:gap-3 md:gap-6 mb-6 md:mb-8">
             <button
               onClick={() => setActiveCategory("all")}
-              className={`text-xs md:text-sm font-bold uppercase tracking-widest transition-all duration-500 pb-2 border-b-2 transform hover:scale-110 whitespace-nowrap ${
+              className={`text-xs md:text-sm font-bold uppercase tracking-widest transition-all duration-500 pb-2 border-b-2 transform hover:scale-110 ${
                 activeCategory === "all" 
                   ? "text-white border-accent" 
                   : "text-slate-500 border-transparent hover:text-slate-300"
@@ -218,7 +218,7 @@ export default function Projects() {
             </button>
             <button
               onClick={() => setActiveCategory("design")}
-              className={`text-xs md:text-sm font-bold uppercase tracking-widest transition-all duration-500 pb-2 border-b-2 transform hover:scale-110 whitespace-nowrap ${
+              className={`text-xs md:text-sm font-bold uppercase tracking-widest transition-all duration-500 pb-2 border-b-2 transform hover:scale-110 ${
                 activeCategory === "design" 
                   ? "text-white border-accent" 
                   : "text-slate-500 border-transparent hover:text-slate-300"
@@ -228,7 +228,7 @@ export default function Projects() {
             </button>
             <button
               onClick={() => setActiveCategory("web")}
-              className={`text-xs md:text-sm font-bold uppercase tracking-widest transition-all duration-500 pb-2 border-b-2 transform hover:scale-110 whitespace-nowrap ${
+              className={`text-xs md:text-sm font-bold uppercase tracking-widest transition-all duration-500 pb-2 border-b-2 transform hover:scale-110 ${
                 activeCategory === "web" 
                   ? "text-white border-accent" 
                   : "text-slate-500 border-transparent hover:text-slate-300"
@@ -238,7 +238,7 @@ export default function Projects() {
             </button>
             <button
               onClick={() => setActiveCategory("programming")}
-              className={`text-xs md:text-sm font-bold uppercase tracking-widest transition-all duration-500 pb-2 border-b-2 transform hover:scale-110 whitespace-nowrap ${
+              className={`text-xs md:text-sm font-bold uppercase tracking-widest transition-all duration-500 pb-2 border-b-2 transform hover:scale-110 ${
                 activeCategory === "programming" 
                   ? "text-white border-accent" 
                   : "text-slate-500 border-transparent hover:text-slate-300"
