@@ -67,16 +67,16 @@ export default function Skills() {
   }, []);
 
   return (
-    <section ref={sectionRef} id="skills" className="py-32 px-6 lg:px-8 bg-dark relative overflow-hidden">
+    <section ref={sectionRef} id="skills" className="py-16 sm:py-24 lg:py-32 px-4 sm:px-6 lg:px-8 bg-dark relative overflow-hidden">
       <div className="max-w-7xl mx-auto">
-        <div className="mb-20">
-          <h2 className="text-4xl md:text-5xl font-black text-white mb-4 tracking-tight">
+        <div className="mb-12 sm:mb-16 lg:mb-20">
+          <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-black text-white mb-4 tracking-tight">
             [.SKILLS]
           </h2>
         </div>
 
         {/* Skills Grid */}
-        <div className="grid md:grid-cols-3 gap-8 mb-20">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 lg:gap-8 mb-12 sm:mb-16 lg:mb-20">
           {skills.map((skill) => (
             <div
               key={skill.category}

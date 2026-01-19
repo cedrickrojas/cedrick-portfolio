@@ -1,35 +1,35 @@
 export default function Footer() {
   return (
-    <footer className="bg-black text-white py-16 px-6 lg:px-8 border-t border-slate-800">
+    <footer className="bg-black text-white py-12 sm:py-16 px-4 sm:px-6 lg:px-8 border-t border-slate-800">
       <div className="max-w-7xl mx-auto">
-        <div className="grid md:grid-cols-3 gap-12 mb-12">
+        <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-6 sm:gap-8 lg:gap-12 mb-8 sm:mb-12">
           <div>
-            <h3 className="text-2xl font-black mb-4 tracking-tight">CEDRICK</h3>
-            <p className="text-slate-400 leading-relaxed text-base">
+            <h3 className="text-lg sm:text-2xl font-black mb-3 sm:mb-4 tracking-tight">CEDRICK</h3>
+            <p className="text-slate-400 leading-relaxed text-xs sm:text-base">
               Graphic designer crafting visual identities and creative solutions that make brands stand out.
             </p>
           </div>
 
           <div>
-            <h4 className="font-bold mb-6 uppercase tracking-wider">Quick Links</h4>
-            <ul className="space-y-3">
+            <h4 className="font-bold mb-4 sm:mb-6 uppercase tracking-wider text-sm">Quick Links</h4>
+            <ul className="space-y-2 sm:space-y-3">
               <li>
-                <a href="#about" className="text-slate-400 hover:text-accent transition-colors font-medium">
+                <a href="#about" className="text-slate-400 hover:text-accent transition-colors font-medium text-xs sm:text-base">
                   About
                 </a>
               </li>
               <li>
-                <a href="#projects" className="text-slate-400 hover:text-accent transition-colors font-medium">
+                <a href="#projects" className="text-slate-400 hover:text-accent transition-colors font-medium text-xs sm:text-base">
                   Projects
                 </a>
               </li>
               <li>
-                <a href="#skills" className="text-slate-400 hover:text-accent transition-colors font-medium">
+                <a href="#skills" className="text-slate-400 hover:text-accent transition-colors font-medium text-xs sm:text-base">
                   Skills
                 </a>
               </li>
               <li>
-                <a href="#contact" className="text-slate-400 hover:text-accent transition-colors font-medium">
+                <a href="#contact" className="text-slate-400 hover:text-accent transition-colors font-medium text-xs sm:text-base">
                   Contact
                 </a>
               </li>
@@ -37,8 +37,8 @@ export default function Footer() {
           </div>
 
           <div>
-            <h4 className="font-bold mb-6 uppercase tracking-wider">Connect</h4>
-            <div className="flex gap-4">
+            <h4 className="font-bold mb-4 sm:mb-6 uppercase tracking-wider text-sm">Connect</h4>
+            <div className="flex gap-3 sm:gap-4">
               <a
                 href="https://instagram.com"
                 target="_blank"

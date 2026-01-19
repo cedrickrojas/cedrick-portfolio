@@ -28,7 +28,7 @@ export default function Hero() {
   return (
     <section
       ref={heroRef}
-      className="min-h-screen flex items-center justify-center px-6 lg:px-8 pt-16 bg-gradient-to-br from-dark via-dark-light to-dark relative overflow-hidden"
+      className="min-h-screen flex items-center justify-center px-4 sm:px-6 lg:px-8 pt-20 sm:pt-24 bg-gradient-to-br from-dark via-dark-light to-dark relative overflow-hidden"
     >
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_50%,rgba(14,165,233,0.15),transparent_50%)] animate-pulse" style={{ animationDuration: "4s" }} />
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_70%_80%,rgba(14,165,233,0.08),transparent_50%)] animate-pulse" style={{ animationDuration: "6s" }} />
@@ -39,16 +39,16 @@ export default function Hero() {
         <div className="absolute bottom-20 right-1/3 w-1 h-1 bg-sky-300 rounded-full animate-float" style={{ animationDelay: "0.5s" }} />
       </div>
       
-      <div className="max-w-6xl mx-auto text-center opacity-0 relative z-10" style={{ animation: "fadeIn 1s ease-out forwards" }}>
-        <p className="text-xs sm:text-sm md:text-base text-accent mb-2 sm:mb-3 uppercase tracking-widest font-bold animate-text-reveal" style={{ animationDelay: "0.2s", opacity: 0 }}>
+      <div className="max-w-6xl mx-auto text-center opacity-0 relative z-10 px-2 sm:px-4" style={{ animation: "fadeIn 1s ease-out forwards" }}>
+        <p className="text-xs sm:text-sm md:text-base text-accent mb-2 sm:mb-4 uppercase tracking-widest font-bold animate-text-reveal" style={{ animationDelay: "0.2s", opacity: 0 }}>
           CEDRICK
         </p>
         
-        <h1 className="text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-black bg-clip-text text-transparent bg-gradient-to-r from-white via-accent to-white mb-10 sm:mb-16 md:mb-20 uppercase tracking-tight animate-text-reveal" style={{ animationDelay: "0.4s", opacity: 0 }}>
+        <h1 className="text-2xl sm:text-4xl md:text-5xl lg:text-7xl font-black bg-clip-text text-transparent bg-gradient-to-r from-white via-accent to-white mb-6 sm:mb-12 md:mb-16 lg:mb-20 uppercase tracking-tight animate-text-reveal" style={{ animationDelay: "0.4s", opacity: 0 }}>
           GRAPHIC DESIGNER
         </h1>
 
-        <h2 className="text-2xl sm:text-3xl md:text-5xl lg:text-6xl font-black text-white mb-8 sm:mb-12 md:mb-16 tracking-tight animate-text-reveal" style={{ animationDelay: "0.6s", opacity: 0 }}>
+        <h2 className="text-xl sm:text-2xl md:text-4xl lg:text-6xl font-black text-white mb-6 sm:mb-10 md:mb-14 lg:mb-16 tracking-tight animate-text-reveal" style={{ animationDelay: "0.6s", opacity: 0 }}>
           P O R T F O L I O
         </h2>
 

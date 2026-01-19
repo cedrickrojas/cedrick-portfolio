@@ -29,16 +29,16 @@ export default function About() {
   }, []);
 
   return (
-    <section ref={sectionRef} id="about" className="py-32 px-6 lg:px-8 bg-dark relative overflow-hidden">
+    <section ref={sectionRef} id="about" className="py-16 sm:py-24 lg:py-32 px-4 sm:px-6 lg:px-8 bg-dark relative overflow-hidden">
       <div className="max-w-6xl mx-auto relative z-10">
-        <h2 className="text-4xl md:text-5xl font-black text-white mb-12 tracking-tight animate-on-scroll opacity-0">
+        <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-black text-white mb-8 sm:mb-12 tracking-tight animate-on-scroll opacity-0">
           [.ABOUT ME]
         </h2>
         
-        <div className="grid md:grid-cols-2 gap-16 items-start">
+        <div className="grid md:grid-cols-2 gap-8 sm:gap-12 lg:gap-16 items-start">
           <div className="animate-on-scroll opacity-0">
-            <div className="space-y-6 text-slate-300 leading-relaxed text-base uppercase">
-              <p className="text-xl font-bold mb-8">
+            <div className="space-y-4 sm:space-y-6 text-slate-300 leading-relaxed text-sm sm:text-base uppercase">
+              <p className="text-base sm:text-lg lg:text-xl font-bold mb-6 sm:mb-8">
                 I&apos;M A GRAPHIC DESIGNER WHO COMBINES CREATIVITY AND BOLD EXPRESSION TO CREATE STRIKING, EXPERIMENTAL, AND FUNCTIONAL VISUAL EXPERIENCES.
               </p>
               <p className="text-sm">
