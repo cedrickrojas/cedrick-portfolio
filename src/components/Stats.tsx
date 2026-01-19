@@ -11,10 +11,10 @@ interface Stat {
 }
 
 const stats: Stat[] = [
-  { id: 1, label: "Projects Completed", value: 50, suffix: "+", icon: "📁" },
-  { id: 2, label: "Happy Clients", value: 30, suffix: "+", icon: "😊" },
-  { id: 3, label: "Years in Design", value: 5, suffix: "", icon: "⭐" },
-  { id: 4, label: "Social Reach", value: 25, suffix: "K+", icon: "🚀" }
+  { id: 1, label: "Projects Completed", value: 20, suffix: "+", icon: "📁" },
+  { id: 2, label: "Happy Clients", value: 20, suffix: "+", icon: "😊" },
+  { id: 3, label: "Years in Design", value: 3, suffix: "", icon: "⭐" },
+  { id: 4, label: "Social Reach", value: 2, suffix: "K+", icon: "🚀" }
 ];
 
 export default function Stats() {

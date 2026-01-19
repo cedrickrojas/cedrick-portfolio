@@ -16,28 +16,56 @@ const services: Service[] = [
     title: "BRANDING & IDENTITY",
     description: "Create powerful visual identities that define your brand",
     features: ["Logo Design", "Brand Guidelines", "Color Strategy", "Typography"],
-    icon: "🎨"
+    icon: ""
   },
   {
     id: 2,
-    title: "POSTER & PRINT DESIGN",
-    description: "Eye-catching promotional materials that demand attention",
-    features: ["Event Posters", "Concert Artwork", "Print Production", "Social Media"],
-    icon: "📰"
+    title: "WEB DESIGN & DEVELOPMENT",
+    description: "Modern, responsive websites that bring your vision to life",
+    features: ["UI/UX Design", "Responsive Development", "Landing Pages", "E-commerce"],
+    icon: ""
   },
   {
     id: 3,
-    title: "MUSIC & ALBUM ART",
-    description: "Sonic visual experiences that enhance musical storytelling",
-    features: ["Album Covers", "Single Artwork", "Playlist Design", "Vinyl Art"],
-    icon: "🎵"
+    title: "POSTER & PRINT DESIGN",
+    description: "Eye-catching promotional materials that demand attention",
+    features: ["Event Posters", "Concert Artwork", "Print Production", "Social Media"],
+    icon: ""
   },
   {
     id: 4,
+    title: "MUSIC & ALBUM ART",
+    description: "Sonic visual experiences that enhance musical storytelling",
+    features: ["Album Covers", "Single Artwork", "Playlist Design", "Vinyl Art"],
+    icon: ""
+  },
+  {
+    id: 5,
     title: "EXPERIMENTAL DESIGN",
     description: "Bold, unconventional designs that push creative boundaries",
     features: ["3D Design", "Motion Graphics", "Digital Art", "Visual Effects"],
-    icon: "✨"
+    icon: ""
+  },
+  {
+    id: 6,
+    title: "FULL-STACK DEVELOPMENT",
+    description: "Complete web applications from backend to frontend",
+    features: ["RESTful APIs", "Database Design", "Authentication", "Deployment"],
+    icon: ""
+  },
+  {
+    id: 7,
+    title: "MOBILE APP DEVELOPMENT",
+    description: "Native and cross-platform mobile applications",
+    features: ["React Native", "iOS & Android", "App Store Deploy", "Push Notifications"],
+    icon: ""
+  },
+  {
+    id: 8,
+    title: "AUTOMATION & SCRIPTING",
+    description: "Custom tools and scripts to optimize your workflow",
+    features: ["Python Scripts", "Task Automation", "Data Processing", "CLI Tools"],
+    icon: ""
   }
 ];
 

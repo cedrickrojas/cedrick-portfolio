@@ -112,17 +112,66 @@ const projects: Project[] = [
     image: "https://images.unsplash.com/photo-1561998338-13ad7883b20f?w=800&q=80",
     tags: ["React", "Design", "Web"],
   },
+  {
+    id: 9,
+    title: "TASK MANAGEMENT API",
+    category: "Programming",
+    description: "RESTful API for project management with authentication and real-time updates",
+    problem: "Team needed custom backend solution for their workflow app with complex permissions and real-time collaboration.",
+    solution: "Built scalable Node.js API with Express, MongoDB, JWT authentication, WebSocket integration, and role-based access control.",
+    process: "API design → Database schema → Authentication → Endpoints → WebSocket setup → Testing → Documentation",
+    outcome: "API handles 10K+ daily requests. Powers mobile and web apps with 99.9% uptime.",
+    image: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800&q=80",
+    tags: ["Node.js", "MongoDB", "API"],
+  },
+  {
+    id: 10,
+    title: "E-COMMERCE DASHBOARD",
+    category: "Programming",
+    description: "Admin dashboard for online store with analytics and inventory management",
+    problem: "Store owner needed centralized system to track sales, inventory, and customer data across multiple platforms.",
+    solution: "Developed React dashboard with data visualization, real-time inventory tracking, sales analytics, and automated reporting.",
+    process: "Requirements → Data modeling → Dashboard design → Chart implementation → Backend integration → Deployment",
+    outcome: "Reduced inventory errors by 45%. Owner saves 10+ hours weekly on manual reporting.",
+    image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80",
+    tags: ["React", "TypeScript", "Charts"],
+  },
+  {
+    id: 11,
+    title: "AUTOMATION TOOL",
+    category: "Programming",
+    description: "Python script suite for automating repetitive design workflow tasks",
+    problem: "Spending hours on repetitive file processing, image resizing, and format conversions for client deliverables.",
+    solution: "Created Python automation scripts for batch image processing, file organization, PDF generation, and social media formatting.",
+    process: "Task analysis → Script development → Testing → CLI interface → Documentation → GitHub release",
+    outcome: "Saves 15+ hours monthly. Shared on GitHub with 200+ stars. Used by other designers.",
+    image: "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=800&q=80",
+    tags: ["Python", "Automation", "CLI"],
+  },
+  {
+    id: 12,
+    title: "MOBILE FITNESS APP",
+    category: "Programming",
+    description: "React Native workout tracking app with progress visualization",
+    problem: "Gym-goers wanted simple, ad-free app to log workouts and track progress without complex features.",
+    solution: "Built minimalist mobile app with workout logging, progress charts, exercise library, and offline functionality.",
+    process: "User interviews → Wireframes → React Native setup → Feature development → Testing → App Store submission",
+    outcome: "1000+ downloads in first month. 4.7-star rating. Featured in fitness app roundup article.",
+    image: "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=800&q=80",
+    tags: ["React Native", "Mobile", "Firebase"],
+  },
 ];
 
 export default function Projects() {
   const [selectedProject, setSelectedProject] = useState<Project | null>(null);
-  const [activeCategory, setActiveCategory] = useState<"all" | "design" | "web">("all");
+  const [activeCategory, setActiveCategory] = useState<"all" | "design" | "web" | "programming">("all");
   const sectionRef = useRef<HTMLElement>(null);
 
   const designProjects = projects.filter(p => ["Music Design", "Event Poster", "Event Graphics", "Apparel Graphics"].includes(p.category));
   const webProjects = projects.filter(p => p.category === "Web Development");
+  const programmingProjects = projects.filter(p => p.category === "Programming");
   
-  const displayedProjects = activeCategory === "design" ? designProjects : activeCategory === "web" ? webProjects : projects;
+  const displayedProjects = activeCategory === "design" ? designProjects : activeCategory === "web" ? webProjects : activeCategory === "programming" ? programmingProjects : projects;
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -186,6 +235,16 @@ export default function Projects() {
               }`}
             >
               03. WEB PROJECTS
+            </button>
+            <button
+              onClick={() => setActiveCategory("programming")}
+              className={`text-xs md:text-sm font-bold uppercase tracking-widest transition-all duration-500 pb-2 border-b-2 transform hover:scale-110 whitespace-nowrap ${
+                activeCategory === "programming" 
+                  ? "text-white border-accent" 
+                  : "text-slate-500 border-transparent hover:text-slate-300"
+              }`}
+            >
+              04. PROGRAMMING
             </button>
           </div>
           
