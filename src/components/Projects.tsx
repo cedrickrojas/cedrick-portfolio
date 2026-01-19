@@ -168,10 +168,9 @@ export default function Projects() {
   const sectionRef = useRef<HTMLElement>(null);
 
   const designProjects = projects.filter(p => ["Music Design", "Event Poster", "Event Graphics", "Apparel Graphics"].includes(p.category));
-  const webProjects = projects.filter(p => p.category === "Web Development");
-  const programmingProjects = projects.filter(p => p.category === "Programming");
+  const webCodeProjects = projects.filter(p => p.category === "Web Development" || p.category === "Programming");
   
-  const displayedProjects = activeCategory === "design" ? designProjects : activeCategory === "web" ? webProjects : activeCategory === "programming" ? programmingProjects : projects;
+  const displayedProjects = activeCategory === "design" ? designProjects : activeCategory === "web" ? webCodeProjects : projects;
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -205,10 +204,10 @@ export default function Projects() {
           </h2>
           
           {/* Category Filter */}
-          <div className="flex flex-wrap gap-2 sm:gap-3 md:gap-6 mb-6 md:mb-8">
+          <div className="flex flex-wrap gap-4 sm:gap-6 md:gap-8 mb-6 md:mb-8">
             <button
               onClick={() => setActiveCategory("all")}
-              className={`text-xs md:text-sm font-bold uppercase tracking-widest transition-all duration-500 pb-2 border-b-2 transform hover:scale-110 ${
+              className={`text-xs sm:text-sm md:text-base font-bold uppercase tracking-widest transition-all duration-500 pb-2 border-b-2 transform hover:scale-110 ${
                 activeCategory === "all" 
                   ? "text-white border-accent" 
                   : "text-slate-500 border-transparent hover:text-slate-300"
@@ -218,7 +217,7 @@ export default function Projects() {
             </button>
             <button
               onClick={() => setActiveCategory("design")}
-              className={`text-xs md:text-sm font-bold uppercase tracking-widest transition-all duration-500 pb-2 border-b-2 transform hover:scale-110 ${
+              className={`text-xs sm:text-sm md:text-base font-bold uppercase tracking-widest transition-all duration-500 pb-2 border-b-2 transform hover:scale-110 ${
                 activeCategory === "design" 
                   ? "text-white border-accent" 
                   : "text-slate-500 border-transparent hover:text-slate-300"
@@ -228,23 +227,13 @@ export default function Projects() {
             </button>
             <button
               onClick={() => setActiveCategory("web")}
-              className={`text-xs md:text-sm font-bold uppercase tracking-widest transition-all duration-500 pb-2 border-b-2 transform hover:scale-110 ${
-                activeCategory === "web" 
+              className={`text-xs sm:text-sm md:text-base font-bold uppercase tracking-widest transition-all duration-500 pb-2 border-b-2 transform hover:scale-110 ${
+                activeCategory === "web" || activeCategory === "programming"
                   ? "text-white border-accent" 
                   : "text-slate-500 border-transparent hover:text-slate-300"
               }`}
             >
-              03. WEB PROJECTS
-            </button>
-            <button
-              onClick={() => setActiveCategory("programming")}
-              className={`text-xs md:text-sm font-bold uppercase tracking-widest transition-all duration-500 pb-2 border-b-2 transform hover:scale-110 ${
-                activeCategory === "programming" 
-                  ? "text-white border-accent" 
-                  : "text-slate-500 border-transparent hover:text-slate-300"
-              }`}
-            >
-              04. PROGRAMMING
+              03. WEB & CODE
             </button>
           </div>
           
