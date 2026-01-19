@@ -197,10 +197,10 @@ export default function Projects() {
   }, []);
 
   return (
-    <section ref={sectionRef} id="projects" className="py-20 md:py-32 px-4 md:px-6 lg:px-8 bg-dark-light">
+    <section ref={sectionRef} id="projects" className="py-12 md:py-20 lg:py-32 px-3 sm:px-4 md:px-6 lg:px-8 bg-dark-light">
       <div className="max-w-7xl mx-auto">
-        <div className="mb-12 md:mb-20">
-          <h2 className="text-3xl md:text-4xl lg:text-5xl font-black text-white mb-6 md:mb-8 tracking-tight">
+        <div className="mb-8 md:mb-12 lg:mb-20">
+          <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-black text-white mb-4 md:mb-6 tracking-tight">
             [.CONTENTS]
           </h2>
           
@@ -260,7 +260,7 @@ export default function Projects() {
               className="project-card group bg-dark overflow-hidden transition-all duration-500 cursor-pointer border border-slate-800 hover:border-accent/70 opacity-0 hover:shadow-2xl hover:shadow-accent/30 transform hover:-translate-y-2 sm:hover:-translate-y-3 hover:bg-dark-light"
               onClick={() => setSelectedProject(project)}
             >
-              <div className="relative h-64 sm:h-72 md:h-80 overflow-hidden bg-black">
+              <div className="relative h-48 sm:h-56 md:h-72 lg:h-80 overflow-hidden bg-black">
                 <img
                   src={project.image}
                   alt={project.title}
@@ -270,16 +270,16 @@ export default function Projects() {
                 <div className="absolute inset-0 bg-gradient-to-b from-accent/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
               </div>
               
-              <div className="p-4 sm:p-5 md:p-6">
-                <span className="text-xs font-bold text-accent/80 uppercase tracking-widest group-hover:text-accent transition-colors text-[10px] sm:text-xs">{project.category}</span>
-                <h3 className="text-lg sm:text-xl font-black text-white mt-2 mb-3 group-hover:text-accent transition-colors tracking-tight uppercase">
+              <div className="p-3 sm:p-4 md:p-5 lg:p-6">
+                <span className="text-[9px] sm:text-xs font-bold text-accent/80 uppercase tracking-widest group-hover:text-accent transition-colors">{project.category}</span>
+                <h3 className="text-base sm:text-lg md:text-xl font-black text-white mt-2 mb-2 md:mb-3 group-hover:text-accent transition-colors tracking-tight uppercase">
                   {project.title}
                 </h3>
-                <div className="flex flex-wrap gap-2 mt-3">
+                <div className="flex flex-wrap gap-1.5 sm:gap-2 mt-2">
                   {project.tags.map((tag) => (
                     <span
                       key={tag}
-                      className="text-[10px] sm:text-xs text-slate-600 uppercase tracking-wider group-hover:text-slate-400 transition-colors bg-slate-800/50 px-2 py-1 rounded"
+                      className="text-[8px] sm:text-xs text-slate-600 uppercase tracking-wider group-hover:text-slate-400 transition-colors bg-slate-800/50 px-1.5 sm:px-2 py-0.5 sm:py-1 rounded"
                     >
                       {tag}
                     </span>

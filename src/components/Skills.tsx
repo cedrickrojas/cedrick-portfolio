@@ -67,27 +67,27 @@ export default function Skills() {
   }, []);
 
   return (
-    <section ref={sectionRef} id="skills" className="py-16 sm:py-24 lg:py-32 px-4 sm:px-6 lg:px-8 bg-dark relative overflow-hidden">
+    <section ref={sectionRef} id="skills" className="py-12 sm:py-16 md:py-24 lg:py-32 px-3 sm:px-4 md:px-6 lg:px-8 bg-dark relative overflow-hidden">
       <div className="max-w-7xl mx-auto">
-        <div className="mb-12 sm:mb-16 lg:mb-20">
-          <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-black text-white mb-4 tracking-tight">
+        <div className="mb-8 sm:mb-10 md:mb-16 lg:mb-20">
+          <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-black text-white mb-3 md:mb-4 tracking-tight">
             [.SKILLS]
           </h2>
         </div>
 
         {/* Skills Grid */}
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 lg:gap-8 mb-12 sm:mb-16 lg:mb-20">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-4 md:gap-6 lg:gap-8 mb-8 sm:mb-12 md:mb-16 lg:mb-20">
           {skills.map((skill) => (
             <div
               key={skill.category}
-              className="skill-card bg-gradient-to-br from-dark-light/50 to-dark/30 rounded-xl p-8 hover:shadow-2xl hover:shadow-accent/20 transition-all duration-500 border border-slate-700/50 hover:border-accent/80 opacity-0 transform hover:scale-105 hover:bg-gradient-to-br hover:from-dark-light hover:to-dark"
+              className="skill-card bg-gradient-to-br from-dark-light/50 to-dark/30 rounded-lg sm:rounded-xl p-4 sm:p-5 md:p-8 hover:shadow-2xl hover:shadow-accent/20 transition-all duration-500 border border-slate-700/50 hover:border-accent/80 opacity-0 transform hover:scale-105 hover:bg-gradient-to-br hover:from-dark-light hover:to-dark"
             >
-              <h3 className="text-2xl font-bold text-white mb-6 tracking-tight uppercase group-hover:text-accent transition-colors">{skill.category}</h3>
-              <ul className="space-y-4">
+              <h3 className="text-lg sm:text-xl md:text-2xl font-bold text-white mb-3 sm:mb-4 md:mb-6 tracking-tight uppercase group-hover:text-accent transition-colors">{skill.category}</h3>
+              <ul className="space-y-2 sm:space-y-3 md:space-y-4">
                 {skill.items.map((item) => (
-                  <li key={item} className="flex items-center text-slate-300 text-base hover:text-white transition-colors">
+                  <li key={item} className="flex items-center text-slate-300 text-xs sm:text-sm md:text-base hover:text-white transition-colors">
                     <svg
-                      className="w-5 h-5 text-accent mr-3 flex-shrink-0"
+                      className="w-4 sm:w-5 h-4 sm:h-5 text-accent mr-2 sm:mr-3 flex-shrink-0"
                       fill="currentColor"
                       viewBox="0 0 20 20"
                     >
